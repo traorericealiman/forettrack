@@ -9,10 +9,10 @@ class Settings(BaseSettings):
     supabase_storage_bucket: str = "photos"
 
     # JWT
-    jwt_secret: str = "CHANGE_ME_IN_PRODUCTION_USE_A_LONG_RANDOM_STRING"
+    jwt_secret: str                  
     jwt_algorithm: str = "HS256"
-    jwt_access_minutes: int = 15       # access token : 15 min
-    jwt_refresh_days: int = 30         # refresh token : 30 jours
+    jwt_access_minutes: int = 15
+    jwt_refresh_days: int = 30
 
     class Config:
         env_file = ".env"
